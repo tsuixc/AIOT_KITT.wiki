@@ -25,7 +25,7 @@ If you also run into any issues, [feel free to share your thoughts or solutions 
   
 ### Phase II: Installing [JetBot_ROS](https://github.com/dusty-nv/jetbot_ros)
 1. Install ROS Melodic
-    * ROS org provide 4 options to install, and I try every of them. It turns out only option 2: "ros-melodic-desktop" works fine for me.
+    * ROS org provide 4 options to install, and I try every of them. It turns out only option 2: "[ros-melodic-desktop](http://wiki.ros.org/melodic/Installation/Ubuntu)" works fine for me.
 2. Build Jetson Inference
     * Very time consuming, especially when you want to install all the networks (ONNX) into your JetBot. And that's why 64GB/128GB or above are recommended.
 3. Build ros_deep_learning
