@@ -1,4 +1,6 @@
-Welcome to the **AIOT_Knight_Rider** Wiki! Here to share with you my personal hands-on experiences, problems encounted and findings that I learned from [NVIDIA Jetson Nano's](https://developer.nvidia.com/embedded/jetson-nano-developer-kit) major repositories created by [NVIDIA AI IOT](https://github.com/NVIDIA-AI-IOT) and [dusty_nv](https://github.com/dusty-nv)!  
+Welcome to the **AIOT_Knight_Rider** Wiki!  
+  
+Here to share with you my personal hands-on experiences, problems encounted and findings that I learned from [NVIDIA Jetson Nano's](https://developer.nvidia.com/embedded/jetson-nano-developer-kit) major repositories created by [NVIDIA AI IOT](https://github.com/NVIDIA-AI-IOT) and [dusty_nv](https://github.com/dusty-nv)!  
   
 Here they are:  
 [JetBot](https://github.com/NVIDIA-AI-IOT/jetbot)  
