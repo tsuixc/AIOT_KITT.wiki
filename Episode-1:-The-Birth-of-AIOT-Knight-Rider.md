@@ -10,7 +10,7 @@ If you also run into any issues, or any problems you solved, [please feel free t
 
 > _PS. Please follow official instructions, the information below will only highlight the problems that I had as  reminders._
 ### Phase I: Building JetBot  
-1. ["Bill of Materials"](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials):Buy everything you need to build JetBot!  
+1. [Bill of Materials](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials):Buy everything you need to build JetBot!  
     * Camera module: Jetson Nano doesn't support Raspberry pi V1.
 2. Follow the [hardware setup](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/hardware-setup)
     * Step 10-2, pretty tough! Make sure you solder every pins and watch out the PiOLED screen. 
