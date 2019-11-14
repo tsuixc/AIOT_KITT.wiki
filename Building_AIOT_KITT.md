@@ -7,7 +7,7 @@ Here they are:
 [Jetson Inference](https://github.com/dusty-nv/jetson-inference)  
 [JetBot ROS](https://github.com/dusty-nv/jetbot_ros)  
   
-If you also run into any issues, or any problems encountered, [feel free to share your thoughts or solutions here](https://github.com/tsuixc/AIOT_KNIGHT_RIDER/issues)!    
+If you also run into any issues, [feel free to share your thoughts or solutions here](https://github.com/tsuixc/AIOT_KNIGHT_RIDER/issues)!    
   
 
 > _PS. Please follow official instructions, the information below will only highlight the problems that I had as  reminders._
