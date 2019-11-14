@@ -30,4 +30,4 @@ If you also run into any issues, or any problems you solved, [please feel free t
 4. Build jetbot_ros
     * The repo had been updated weeks ago, it works fine now. You won't suffer like me. (Previously, I suffered a lot at this repo. The catkin_make doesn't work, generated tons of errors which cannot find any right solutions from google. I keep debugging days and nights, re-flashing image again and again. Feel sooooo frustrated, and almost quit. Before that, I wanted to try my last hope, I write to NVIDIA, and the next day, I received NVIDIA's message with updated repo. Bingo! I finally received a successfully installed line from cmd window. Yes, I made it.)
   
-(To be continued...)
+_(To be continued...)_
