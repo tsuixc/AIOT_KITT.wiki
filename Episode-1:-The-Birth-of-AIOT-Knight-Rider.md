@@ -8,7 +8,7 @@ Here they are:
 If you also run into any issues, or any problems you solved, [please feel free to share here](https://github.com/tsuixc/AIOT_KNIGHT_RIDER/issues)!    
   
 
-_(PS. Please follow official's instructions, following information will only highlight the problems or tips that I had as reminders.)_
+> _PS. Please follow official instructions, the information below will only highlight the problems that I had as  reminders._
 ### Phase I: Building JetBot  
 1. Buy materials: Everything you need to build JetBot, visit ["Bill of Materials"](https://github.com/NVIDIA-AI-IOT/jetbot/wiki/bill-of-materials)!  
     * Camera module: Jetson Nano doesn't support Raspberry pi V1.
